@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url('https://tse1.mm.bing.net/th/id/OIP.869kPHS60bca9WRVd4cHIwHaE4?rs=1&pid=ImgDetMain&o=7&rm=3');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #ffffff;
+    margin-bottom: 20px;
+}
+
+nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #007BFF;
+}
+
+#cars {
+    display: flex;
+    flex-wrap: wrap;            
+    justify-content: center;     
+    align-items: center;
+    gap: 20px;                  
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+.car-card {
+    width: 280px;
+    background-color: #ffffff;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+    position: relative;
+}
+
+.car-card h3 {
+    margin: 10px 0;
+    color:black;
+}
+
+.car-card p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+
+.car-card img {
+    width: 260px;      
+    height: 260px;
+    display: block;
+    margin: 0 auto;     
+    border-radius: 8px;
+}
+
+
+.details-btn, .buy-btn {
+    padding: 8px 12px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.details-btn {
+    background-color: #007BFF;
+    color: white;
+}
+
+
+.buy-btn {
+    background-color: #28A745;
+    color: white;
+}
+
+.details-btn:hover {
+    background-color: #0056b3;
+}
+
+.buy-btn:hover {
+    background-color: #1e7e34;
+}
+
+
+#contact {
+    text-align: center;
+    padding: 30px 0;
+    background-color: #ffffff;
+    margin-top: 20px;
+}
+.details-section {
+    text-align: center;
+    padding: 20px;
+}
+
+.details-image {
+    width: 60%;            /* main size */
+    max-width: 1100px;     /* prevents huge images on large screens */
+    border-radius: 15px;
+    display: block;
+    margin: 0 auto;
+    object-fit: cover;     /* keeps proportions nice if image is bigger */
+}
+
